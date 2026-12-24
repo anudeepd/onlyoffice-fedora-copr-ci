@@ -60,7 +60,7 @@
 # lives under /opt, so the library requires come from those files, not it.
 
 Name:           onlyoffice-desktopeditors
-Version:        9.4.0
+Version:        10.0.0
 Release:        %autorelease
 Summary:        Desktop editors for text docs, spreadsheets, presentations, PDFs, and PDF forms
 License:        AGPL-3.0-only
