@@ -212,6 +212,7 @@ jobs:
           DIGEST_ARM: ${{ needs.GetLatestVersion.outputs.DIGEST_ARM }}
           DIGEST_HELP: ${{ needs.GetLatestVersion.outputs.DIGEST_HELP }}
         run: |
+          set -o pipefail
           rpmdev-setuptree
           # Force builds get a unique Release so we never collide with an
           # existing NVR in COPR (duplicate NVRs desync repodata from the
