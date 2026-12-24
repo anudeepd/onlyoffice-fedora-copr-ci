@@ -48,7 +48,7 @@
     <binary>onlyoffice-desktopeditors</binary>
   </provides>
   <releases>
-    <release version="9.4.0" date="2026-05-19"/>
+    <release version="10.0.0" date="2026-12-24"/>
   </releases>
   <content_rating type="oars-1.1"/>
 </component>
