@@ -252,6 +252,6 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/org.onlyoffice.deskto
 /opt/onlyoffice/desktopeditors/editors/web-apps/apps/*/main/resources/help/
 
 %changelog
-* Sun Sep 13 2026 Anudeep D <anudeepd2@gmail.com> - 9.4.0-1
+* Sun Sep 13 2026 Anudeep D <anudeepd2@gmail.com> - 10.0.0-1
 - Initial Fedora repackaging of upstream prebuilt RPMs (x86_64 + aarch64),
   with the offline help tree as a noarch -help subpackage
